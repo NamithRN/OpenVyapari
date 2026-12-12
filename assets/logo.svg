@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" fill="none"><title>OpenVyapari logo</title><desc>Rounded mint-green app icon with the OpenVyapari brackets and V mark.</desc>
+<style>text{font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070C1A"/><stop offset=".55" stop-color="#060A16"/><stop offset="1" stop-color="#04070F"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2FE2AC" stop-opacity=".22"/><stop offset=".5" stop-color="#17C896" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#17C896" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#69C8FF" stop-opacity=".13"/><stop offset="1" stop-color="#69C8FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="vin" cx=".5" cy=".5" r=".78">
+      <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5BF0C3"/><stop offset=".55" stop-color="#28D9A6"/><stop offset="1" stop-color="#0B8F6B"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C4FFEE" stop-opacity=".9"/><stop offset=".5" stop-color="#6BF2CB" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#0A6E52" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142137" stop-opacity=".97"/><stop offset="1" stop-color="#091120" stop-opacity=".95"/></linearGradient>
+<linearGradient id="panelTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33D8A8" stop-opacity=".09"/><stop offset="1" stop-color="#33D8A8" stop-opacity="0"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3BE6B4" stop-opacity=".5"/><stop offset=".5" stop-color="#2382C0" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#B79BFF" stop-opacity=".38"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#33D8A8" stop-opacity="0"/><stop offset=".5" stop-color="#33D8A8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#33D8A8" stop-opacity="0"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2A3A" stop-opacity="0"/><stop offset="1" stop-color="#123B4A" stop-opacity=".5"/></linearGradient>
+<linearGradient id="scang" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8CFFDD" stop-opacity="0"/><stop offset=".5" stop-color="#D6FFF2" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8CFFDD" stop-opacity="0"/></linearGradient>
+<filter id="b8" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="b22" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="22"/></filter>
+<radialGradient id="dotfade" cx=".5" cy=".5" r=".6">
+      <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".55" stop-color="#fff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<g><g transform="translate(140 140)"><rect x="-66" y="-60" width="132" height="126" rx="32" fill="#03110D" opacity=".55" filter="url(#b22)"/><rect x="-64" y="-64" width="128" height="128" rx="33" fill="url(#tile)"/><rect x="-63" y="-63" width="126" height="59" rx="32" fill="url(#sheen)" opacity=".45"/><rect x="-52" y="-52" width="104" height="104" rx="23" fill="none" stroke="#053B30" stroke-opacity=".12" stroke-width="1"/><g fill="none" stroke="#053E33" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M -38 -15.5 L -15.5 0 L -38 15.5"/><path d="M 38 -15.5 L 15.5 0 L 38 15.5"/><path d="M -6.5 4.5 L 0 12.5 L 6.5 4.5" stroke="#0B7D5F" stroke-width="6"/></g><rect x="-64" y="-64" width="128" height="128" rx="33" fill="none" stroke="url(#rim)" stroke-width="1.6"/></g></g>
+</svg>
